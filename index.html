@@ -335,6 +335,8 @@
   .video-wrap iframe, .video-wrap video { width: 100%; height: 100%; border: none; display: block; }
   .video-caption { margin-top: 1rem; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid); }
   .video-list { display: flex; flex-direction: column; gap: 3rem; }
+  .gif-wrap { width: 100%; aspect-ratio: 16/9; background: var(--black); overflow: hidden; }
+  .gif-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
   /* ─────────────── WRITING ─────────────── */
   .writing-cover { cursor: pointer; }
@@ -756,6 +758,13 @@
       </div>
 
       <div>
+        <div class="gif-wrap">
+          <img src="movie&animation/do-re-mi.gif" alt="Looping animation of Amelie's Do Re Mi audition">
+        </div>
+        <p class="video-caption">The Sound of Amelie — Do Re Mi (audition loop)</p>
+      </div>
+
+      <div>
         <div class="video-wrap">
           <iframe src="https://www.youtube.com/embed/MwYcoubNdCc"
           title="The Sound of Music-Do Re Mi" frameborder="0"
@@ -784,6 +793,8 @@
         </div>
         <p class="video-caption">The Sound of Music — The Final Goodbye (archive)</p>
       </div>
+
+      
 
     </div>
   </div>
